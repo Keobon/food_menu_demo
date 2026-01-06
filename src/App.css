@@ -1,0 +1,78 @@
+:root {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+    'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.page {
+  width: 100%;
+  height: 100vh;
+  background: #ffffff;
+  position: relative;
+}
+
+.title {
+  position: absolute;
+  top: 46px;
+  left: 64px;
+  font-size: 20px;
+  font-weight: 500;
+  color: #111;
+}
+
+.center {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 42px;
+}
+
+.tabs {
+  display: flex;
+  gap: 52px;
+}
+
+.tab {
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  font-weight: 500;
+  color: #111;
+  cursor: pointer;
+  padding: 6px 10px;
+}
+
+.tab.active {
+  font-weight: 700;
+}
+
+.tab:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.result {
+  font-size: 22px;
+  font-weight: 500;
+  color: #111;
+  margin-top: 8px;
+}
+
+.reroll {
+  width: 220px;
+  height: 56px;
+  background: #d9d9d9;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.reroll:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
